@@ -35,7 +35,7 @@ TASK-L1-Portfolio/
 
 | Section | Description |
 | --- | --- |
-| Header | Name, role title, avatar and navigation links |
+| Header | Name, role title and navigation links |
 | About Me | A short introduction about my background and interests |
 | Education | My qualifications |
 | Skills | Frontend Development, MERN Stack, DSA, UI/UX Design and more |
