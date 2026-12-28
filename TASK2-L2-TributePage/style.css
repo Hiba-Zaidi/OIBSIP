@@ -175,8 +175,14 @@ p:last-child {
   border-top: 4px solid var(--accent);
   border-radius: 8px;
   padding: 1.35rem;
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
 }
 
+.milestone-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
 .year {
   display: inline-block;
   font-size: 0.85rem;
