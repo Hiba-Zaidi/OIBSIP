@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Web App | Personal Productivity Dashboard</title>
+    <link rel="shortcut icon" href="./fav/apple-touch-icon.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="fullElem daily-goals-fullpage">
+        <div class="daily-goals-app">
+            <header class="goals-header">
+                <div class="goals-title">
+                 
+                    <h1>Daily <span>Goals</span></h1>
+                    <p><b>Set your important goals for today and track your progress</b></p>
+                </div>
+
+                <div class="goals-header-right">
+                    <div class="goal-search">
+                        <i class="ri-search-line" aria-hidden="true"></i>
+                        <input type="text" id="goalSearch" placeholder="Search goals..." aria-label="Search goals">
+                    </div>
+
+                    <button type="button" class="add-goal-btn" id="openGoalModal">
+                        <i class="ri-add-line" aria-hidden="true"></i> Add Goal
+                    </button>
+                </div>
+            </header>
+
+            <div class="goal-statistics">
+                <div class="goal-stat-card completed-card">
+                    <div class="stat-icon">🎯</div>
+                    <div>
+                        <h2>
+                            <span id="completedCount">0</span> /
+                            <span id="totalCount">0</span>
+                        </h2>
+                        <p>Completed</p>
+                    </div>
+                </div>
+
+                <div class="goal-stat-card score-card">
+                    <div class="stat-icon">🏆</div>
+                    <div>
+                        <h2 id="todayScore">0%</h2>
+                        <p>Today's Score</p>
+                    </div>
+                </div>
+
+                <div class="goal-stat-card streak-card">
+                    <div class="stat-icon">🔥</div>
+                    <div>
+                        <h2 id="streakCount">0</h2>
+                        <p>Day Streak</p>
+                    </div>
+                </div>
+
+                <div class="goal-stat-card total-card">
+                    <div class="stat-icon">▥</div>
+                    <div>
+                        <h2 id="totalGoals">0</h2>
+                        <p>Total Goals</p>
+                    </div>
+                </div>
+
+                <div class="keep-going-card">
+                    <h2>Keep Going!</h2>
+                    <p>Little steps make<br>big results.</p>
+                    <div class="target-decoration"></div>
+                </div>
+            </div>
+
+            <div class="goals-main-content">
+                <div class="goals-table-container">
+                    <div class="goals-table-header">
+                        <h2>Today's Goals</h2>
+                    </div>
+
+                    <div class="goal-table-head">
+                        <span>Goal</span>
+                        <span>Category</span>
+                        <span>Priority</span>
+                        <span>Progress</span>
+                        <span>Target Time</span>
+                        <span>Status</span>
+                        <span>Actions</span>
+                    </div>
+
+                    <div id="goalsList" class="goals-list"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="goal-modal" id="goalModal" aria-hidden="true">
+        <div class="goal-modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button type="button" class="close-modal" id="closeGoalModal" aria-label="Close modal">
+                &times;
+            </button>
+
+            <h2 id="modalTitle">Add New Goal</h2>
+
+            <form id="goalForm">
+                <label for="newGoalTitle">Goal</label>
+                <input type="text" id="newGoalTitle" placeholder="Enter your goal..." required>
+
+                <label for="newGoalCategory">Category</label>
+                <select id="newGoalCategory">
+                    <option value="Coding">Coding</option>
+                    <option value="Project">Project</option>
+                    <option value="Career">Career</option>
+                    <option value="Study">Study</option>
+                    <option value="Personal">Personal</option>
+                </select>
+
+                <label for="newGoalPriority">Priority</label>
+                <select id="newGoalPriority">
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+
+                <label for="newGoalTime">Target Time</label>
+                <input type="text" id="newGoalTime" placeholder="e.g. 8:00 PM">
+
+                <button type="submit" class="save-goal-btn" id="saveGoal">Add Goal</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
