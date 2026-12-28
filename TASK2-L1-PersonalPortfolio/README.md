@@ -11,7 +11,7 @@ A responsive personal portfolio  that works as my digital résumé. It showcases
 - Education section
 - Contact section with my email and GitHub and LinkedIn icons
 - Smooth scrolling navigation between sections
-- Consistent colour scheme and font (Montserrat) throughout
+- Consistent colour scheme.
 - Fully responsive layout for desktop, tablet and mobile
 
 ## Tech Used
@@ -35,10 +35,10 @@ TASK-L1-Portfolio/
 
 | Section | Description |
 | --- | --- |
-| Header | Name, role title, avatar and navigation links |
+| Header | Name, role title and navigation links |
 | About Me | A short introduction about my background and interests |
 | Education | My qualifications |
-| Skills | Frontend Development, MERN Stack, DSA, UI/UX Design and more |
+| Skills | Frontend Development, MERN STACk, DSA, UI/UX Design and more |
 | Projects | Project cards with a description and GitHub link |
 | Contact | Email address and social media icons |
 
