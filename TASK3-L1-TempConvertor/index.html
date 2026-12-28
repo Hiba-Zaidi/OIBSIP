@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="converter-card" aria-labelledby="page-title">
+    <h1 id="page-title">Temperature Converter</h1>
+    <p class="subtitle">Convert between Celsius (°C), Fahrenheit (°F), and Kelvin (K).</p>
+
+    <form id="converter-form" novalidate>
+      <div class="field">
+        <label for="temp-input">Temperature Value</label>
+        <input
+          id="temp-input"
+          name="temperature"
+          type="text"
+          inputmode="decimal"
+          placeholder=" 25 or -40"
+          autocomplete="off"
+          aria-describedby="feedback-msg"
+        />
+      </div>
+
+      <fieldset class="field unit-group">
+        <legend>Input Unit</legend>
+        <div class="radio-row">
+          <label class="radio-option">
+            <input type="radio" name="unit" value="C" checked />
+            <span>Celsius (°C)</span>
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="unit" value="F" />
+            <span>Fahrenheit (°F)</span>
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="unit" value="K" />
+            <span>Kelvin (K)</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="actions">
+        <button type="submit" id="convert-btn">Convert</button>
+        <button type="button" id="clear-btn" class="secondary">Clear</button>
+      </div>
+    </form>
+
+    <p id="feedback-msg" class="feedback" role="alert" aria-live="polite"></p>
+
+    <section class="results" aria-label="Converted temperatures">
+      <div class="result-box">
+        <span class="result-label">Celsius</span>
+        <strong id="out-c" class="result-value">— °C</strong>
+      </div>
+      <div class="result-box">
+        <span class="result-label">Fahrenheit</span>
+        <strong id="out-f" class="result-value">— °F</strong>
+      </div>
+      <div class="result-box">
+        <span class="result-label">Kelvin</span>
+        <strong id="out-k" class="result-value">— K</strong>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
