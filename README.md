@@ -8,7 +8,7 @@ Completed Level 1 and Level 2 tasks under **OIBSIP**, covering responsive static
 
 ## Tasks Summary
 
-| Level | Task | Folder | Summary | Status | Links 
+| Level | Task | Folder | Summary | Status | 
 | :--- | :--- | :--- | :--- | :--- |
 | Level 1 | Task 1 | `TASK-L1-LandingPage` | Responsive landing page | Completed | https://github.com/Hiba-Zaidi/OIBSIP/edit/main/README.md#:~:text=TASK%2DL1%2D-,LandingPage,-TASK1%2DL2%2DCalculator
 | Level 1 | Task 2 | `TASK2-L1-PersonalPortfolio` | Personal portfolio site | Completed | https://github.com/Hiba-Zaidi/OIBSIP/edit/main/README.md#:~:text=TASK2%2DL1%2D-,PersonalPortfolio,-TASK2%2DL2%2DTributePage
