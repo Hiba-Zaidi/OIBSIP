@@ -8,15 +8,15 @@ Completed Level 1 and Level 2 tasks under **OIBSIP**, covering responsive static
 
 ## Tasks Summary
 
-| Level | Task | Folder | Summary | Status |
+| Level | Task | Folder | Summary | Status | Links 
 | :--- | :--- | :--- | :--- | :--- |
-| Level 1 | Task 1 | `TASK-L1-LandingPage` | Responsive landing page | Completed |
-| Level 1 | Task 2 | `TASK2-L1-PersonalPortfolio` | Personal portfolio site | Completed |
-| Level 1 | Task 3 | `TASK3-L1-TempConverter` | Temperature conversion utility | Completed |
-| Level 2 | Task 1 | `TASK1-L2-Calculator` | Interactive calculator | Completed |
-| Level 2 | Task 2 | `TASK2-L2-TributePage` | Tribute page layout | Completed |
-| Level 2 | Task 3 | `TASK3-L2-TO-DO-WEBAPP` | Task management web app | Completed |
-| Level 2 | Task 4 | `TASK4-L2-LoginAuthSystem` | Airbnb-inspired auth (React + Express/MongoDB) | Completed |
+| Level 1 | Task 1 | `TASK-L1-LandingPage` | Responsive landing page | Completed | https://github.com/Hiba-Zaidi/OIBSIP/edit/main/README.md#:~:text=TASK%2DL1%2D-,LandingPage,-TASK1%2DL2%2DCalculator
+| Level 1 | Task 2 | `TASK2-L1-PersonalPortfolio` | Personal portfolio site | Completed | https://github.com/Hiba-Zaidi/OIBSIP/edit/main/README.md#:~:text=TASK2%2DL1%2D-,PersonalPortfolio,-TASK2%2DL2%2DTributePage
+| Level 1 | Task 3 | `TASK3-L1-TempConverter` | Temperature conversion utility | Completed | https://github.com/Hiba-Zaidi/OIBSIP/edit/main/README.md#:~:text=TASK3%2DL1%2D-,TempConvertor,-TASK3%2DL2%2DTO
+| Level 2 | Task 1 | `TASK1-L2-Calculator` | Interactive calculator | Completed | https://github.com/Hiba-Zaidi/OIBSIP/edit/main/README.md#:~:text=TASK1%2DL2%2D-,Calculator,-TASK2%2DL1%2DPersonalPortfolio
+| Level 2 | Task 2 | `TASK2-L2-TributePage` | Tribute page layout | Completed | https://github.com/Hiba-Zaidi/OIBSIP/edit/main/README.md#:~:text=TASK2%2DL2%2D-,TributePage,-TASK3%2DL1%2DTempConvertor
+| Level 2 | Task 3 | `TASK3-L2-TO-DO-WEBAPP` | Task management web app | Completed | https://github.com/Hiba-Zaidi/OIBSIP/edit/main/README.md#:~:text=L2%2DTO%2DDO%2D-,WebApp,-TASK4%2DL2%2DLoginAuthSystem
+| Level 2 | Task 4 | `TASK4-L2-LoginAuthSystem` | Airbnb-inspired auth (React + Express/MongoDB) | Completed | https://github.com/Hiba-Zaidi/OIBSIP/edit/main/README.md#:~:text=TASK4%2DL2%2D-,LoginAuthSystem,-backend
 
 ## Task Highlights
 
